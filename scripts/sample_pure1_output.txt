@@ -1,0 +1,131 @@
+Fetching arrays...
+Fetching array tags...
+================================================================================
+ARRAYS
+================================================================================
+
+Array: sn1-fb-c07-17
+  ID: 033ee6fd-2e9b-4e45-b96e-8a91f6a77d3d
+  Model: FlashBlade
+  Version: 4.5.2
+  Space Used: N/A
+
+Array: sn1-x90r2-f06-27
+  ID: 081f096d-1c16-42a6-9855-92678d705a1c
+  Model: FA-X90R3
+  Version: 6.8.7
+  Space Used: N/A
+
+Array: sn1-x90r2-f07-27
+  ID: 1071bf0a-0a22-4a05-8cb1-23a6db9bd075
+  Model: FA-X90R3
+  Version: 6.7.3
+  Space Used: N/A
+
+Array: gso-cbs-aws
+  ID: 3b93cbbc-a153-4ffb-944f-a6f77c88a4cb
+  Model: CBS-V10AR1
+  Version: 6.8.7
+  Space Used: N/A
+
+Array: sn1-x90r2-f05-27
+  ID: 6c1d7213-605f-4920-a7b2-b84f7c5bf191
+  Model: FA-X90R3
+  Version: 6.9.2
+  Space Used: N/A
+
+Array: sn1-x50r2-f07-30
+  ID: 6d9a1ac1-96c8-4da7-8aa0-7e9c7121bc8d
+  Model: FA-X50R2
+  Version: 6.8.5
+  Space Used: N/A
+
+Array: sn1-x90r2-f05-33
+  ID: 730d1874-06c1-4775-9460-18d81fb926da
+  Model: FA-X90R3
+  Version: 6.9.2
+  Space Used: N/A
+
+Array: sn1-x90r2-f06-33
+  ID: ac5fc11f-8b3b-49a0-8261-43baf50b281b
+  Model: FA-X90R3
+  Version: 6.8.7
+  Space Used: N/A
+
+Array: gso-cbs-azure
+  ID: b6e5bf39-0bdb-4d5a-8b82-0f583f4da2a2
+  Model: CBS-V10MP2R2
+  Version: 6.10.0
+  Space Used: N/A
+
+Array: sn1-s200-c09-33
+  ID: c90a205d-4f50-45b0-aee8-d8ac07852286
+  Model: FlashBlade//S200
+  Version: 4.6.3
+  Space Used: N/A
+
+Array: slc6-c60-n3-b35-09
+  ID: cdf5916f-08f2-44cb-b2a5-3617a2314e37
+  Model: FA-C60
+  Version: 6.10.1
+  Space Used: N/A
+
+Array: sn1-c60-e12-16
+  ID: f269a914-00c5-408f-b6ba-a3c4048cdbfd
+  Model: FA-C60
+  Version: 6.8.7
+  Space Used: N/A
+
+Array: slc6-x20r2-n3-b26-35
+  ID: f2cc5418-9b2d-4e8c-9f63-2e6ce17def9b
+  Model: FA-X20R2
+  Version: 6.1.9
+  Space Used: N/A
+
+================================================================================
+ARRAY TAGS
+================================================================================
+
+Array: sn1-c60-e12-16
+  pure1:Environment = VMware
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+Array: sn1-fb-c07-17
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+Array: sn1-x90r2-f05-27
+  pure1:Environment = VMware, Oracle
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+Array: sn1-x90r2-f05-33
+  pure1:Environment = VMware, Oracle
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+Array: sn1-x90r2-f06-27
+  pure1:env = prod
+  pure1:Environment = VMware
+  pure1:location = us-dc-01
+  pure1:loick = magnin
+  pure1:loïck = magnïn
+  pure1:loïck4 = magnïn
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+Array: sn1-x90r2-f06-33
+  pure1:Environment = VMware
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+Array: sn1-x90r2-f07-27
+  pure1:Environment = VMware
+  pure1:Owner = PureTec
+  pure1:State = Production
+
+================================================================================
+Saving to JSON files...
+Arrays saved to arrays.json
+Array tags saved to array_tags.json

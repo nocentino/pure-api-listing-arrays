@@ -1,0 +1,281 @@
+{
+  "total_item_count": 25,
+  "continuation_token": null,
+  "items": [
+    {
+      "resource": {
+        "id": "033ee6fd-2e9b-4e45-b96e-8a91f6a77d3d",
+        "name": "sn1-fb-c07-17",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "033ee6fd-2e9b-4e45-b96e-8a91f6a77d3d",
+        "name": "sn1-fb-c07-17",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    },
+    {
+      "resource": {
+        "id": "1071bf0a-0a22-4a05-8cb1-23a6db9bd075",
+        "name": "sn1-x90r2-f07-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Environment",
+      "value": "VMware"
+    },
+    {
+      "resource": {
+        "id": "1071bf0a-0a22-4a05-8cb1-23a6db9bd075",
+        "name": "sn1-x90r2-f07-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "1071bf0a-0a22-4a05-8cb1-23a6db9bd075",
+        "name": "sn1-x90r2-f07-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    },
+    {
+      "resource": {
+        "id": "ac5fc11f-8b3b-49a0-8261-43baf50b281b",
+        "name": "sn1-x90r2-f06-33",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Environment",
+      "value": "VMware"
+    },
+    {
+      "resource": {
+        "id": "ac5fc11f-8b3b-49a0-8261-43baf50b281b",
+        "name": "sn1-x90r2-f06-33",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "ac5fc11f-8b3b-49a0-8261-43baf50b281b",
+        "name": "sn1-x90r2-f06-33",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    },
+    {
+      "resource": {
+        "id": "f269a914-00c5-408f-b6ba-a3c4048cdbfd",
+        "name": "sn1-c60-e12-16",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Environment",
+      "value": "VMware"
+    },
+    {
+      "resource": {
+        "id": "f269a914-00c5-408f-b6ba-a3c4048cdbfd",
+        "name": "sn1-c60-e12-16",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "f269a914-00c5-408f-b6ba-a3c4048cdbfd",
+        "name": "sn1-c60-e12-16",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    },
+    {
+      "resource": {
+        "id": "6c1d7213-605f-4920-a7b2-b84f7c5bf191",
+        "name": "sn1-x90r2-f05-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Environment",
+      "value": "VMware, Oracle"
+    },
+    {
+      "resource": {
+        "id": "6c1d7213-605f-4920-a7b2-b84f7c5bf191",
+        "name": "sn1-x90r2-f05-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "6c1d7213-605f-4920-a7b2-b84f7c5bf191",
+        "name": "sn1-x90r2-f05-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "env",
+      "value": "prod"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Environment",
+      "value": "VMware"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "location",
+      "value": "us-dc-01"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "loick",
+      "value": "magnin"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "lo\u00efck",
+      "value": "magn\u00efn"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "lo\u00efck4",
+      "value": "magn\u00efn"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "081f096d-1c16-42a6-9855-92678d705a1c",
+        "name": "sn1-x90r2-f06-27",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    },
+    {
+      "resource": {
+        "id": "730d1874-06c1-4775-9460-18d81fb926da",
+        "name": "sn1-x90r2-f05-33",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Environment",
+      "value": "VMware, Oracle"
+    },
+    {
+      "resource": {
+        "id": "730d1874-06c1-4775-9460-18d81fb926da",
+        "name": "sn1-x90r2-f05-33",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "Owner",
+      "value": "PureTec"
+    },
+    {
+      "resource": {
+        "id": "730d1874-06c1-4775-9460-18d81fb926da",
+        "name": "sn1-x90r2-f05-33",
+        "resource_type": "arrays"
+      },
+      "tag_org_id": 0,
+      "namespace": "pure1",
+      "key": "State",
+      "value": "Production"
+    }
+  ]
+}
